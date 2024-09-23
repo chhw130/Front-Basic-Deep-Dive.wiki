@@ -1,1 +1,1 @@
-.
+[React와 Vue 상태관리 및 렌더링 프로세스](https://velog.io/@chhw130/React%EC%99%80-%EB%B9%84%EA%B5%90%ED%95%9C-Vue%EC%9D%98-%EC%83%81%ED%83%9C%EA%B4%80%EB%A6%AC)
